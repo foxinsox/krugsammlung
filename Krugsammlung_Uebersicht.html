@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Krugsammlung Opi &amp; Omi – Übersicht</title>
+<style>
+  :root { --brown: #8b5a2b; --brown-dark: #5a3c1b; }
+  body { font-family: -apple-system, Segoe UI, Helvetica, Arial, sans-serif; max-width: 1100px; margin: 2rem auto; padding: 0 1.25rem; color: #222; line-height: 1.5; }
+  h1 { border-bottom: 2px solid var(--brown); padding-bottom: .4rem; }
+  h2 { margin-top: 2.5rem; color: var(--brown-dark); }
+  h3 { margin: 0 0 .3rem; color: var(--brown-dark); }
+  .disclaimer { background: #fff7e0; border-left: 4px solid #e0b84a; padding: .8rem 1rem; font-size: .92rem; }
+  .summary { background: #f4f0e6; border: 1px solid #d8cdb0; padding: 1rem 1.2rem; border-radius: 8px; }
+  ul { margin-top: .3rem; }
+
+  .card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 1rem 1.2rem 1.2rem;
+    margin: 1.2rem 0;
+    background: #fafafa;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04);
+  }
+  .card.highlight { background: #f1fbec; border-color: #a7d58a; }
+  .card.mittel    { background: #fffef2; border-color: #e6d88a; }
+  .card.gering    { background: #fbf5f5; border-color: #e0bdbd; }
+
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .meta { font-size: .85rem; color: #666; }
+  .price { font-weight: 600; color: var(--brown-dark); font-size: .95rem; white-space: nowrap; }
+
+  .tag { display: inline-block; padding: 2px 9px; border-radius: 10px; font-size: .78rem; font-weight: 600; margin-right: .3rem; }
+  .tag-top { background: #2e7d32; color: #fff; }
+  .tag-mid { background: #c9a227; color: #fff; }
+  .tag-low { background: #9e9e9e; color: #fff; }
+
+  .desc { margin: .6rem 0 .9rem; }
+  .desc p { margin: .35rem 0; }
+
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+  }
+  .gallery figure {
+    margin: 0;
+    width: 180px;
+    text-align: center;
+  }
+  .gallery img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: #fff;
+    cursor: zoom-in;
+    transition: transform .2s;
+  }
+  .gallery img:hover { transform: scale(1.03); }
+  .gallery figcaption { font-size: .72rem; color: #777; margin-top: .2rem; }
+
+  /* Modal / Lightbox */
+  #modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .88);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    cursor: zoom-out;
+    padding: 2rem;
+  }
+  #modal.open { display: flex; }
+  #modal img {
+    max-width: 95vw;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 6px;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, .6);
+  }
+  #modal .close-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1.4rem;
+    font-size: 2rem;
+    color: #fff;
+    background: none;
+    border: none;
+    cursor: pointer;
+    line-height: 1;
+  }
+  #modal .caption {
+    position: absolute;
+    bottom: 1rem;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: #ddd;
+    font-size: .9rem;
+  }
+  #modal .nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,.12);
+    color: #fff;
+    border: none;
+    font-size: 2rem;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    cursor: pointer;
+    line-height: 1;
+  }
+  #modal .nav:hover { background: rgba(255,255,255,.25); }
+  #modal .prev { left: 1rem; }
+  #modal .next { right: 1rem; }
+</style>
+</head>
+<body>
+
+<h1>Krugsammlung Opi &amp; Omi – Kurzübersicht</h1>
+
+<p class="disclaimer">
+<strong>Hinweis:</strong> Die folgende Einschätzung basiert ausschließlich auf den Fotos
+(Form, Dekor, Bodenmarke). Wertangaben sind grobe Richtwerte für den Liebhabermarkt
+(eBay/eBay Kleinanzeigen, Flohmarkt, Sammlerbörse) – ohne tatsächliche Begutachtung
+kann der Wert deutlich abweichen. Für eine Versicherung oder einen Verkauf über 200 €
+empfiehlt sich eine Begutachtung durch einen spezialisierten Händler.
+</p>
+
+<h2>Überblick: Was ist in der Sammlung?</h2>
+<p>
+Die Sammlung umfasst <strong>20 Exemplare</strong> (52 Fotos). Sie ist eine typische
+deutsch-österreichische Bier- und Sammlerkrug-Sammlung, überwiegend aus dem 20. Jahrhundert.
+</p>
+<ul>
+  <li><strong>Villeroy &amp; Boch (Luxembourg / Mettlach):</strong> 6 Stücke – das Rückgrat der Sammlung.</li>
+  <li><strong>Historistische Reliefkrüge &amp; Westerwälder Steinzeug:</strong> 2 Stücke, z. T. älter.</li>
+  <li><strong>Sammler-/Jubiläumskrüge (Post, Jagd, Jahreswechsel):</strong> 5 Stücke.</li>
+  <li><strong>Glaskrüge mit Zinndeckel:</strong> 4 Stücke, einer davon möglicherweise wirklich alt.</li>
+  <li><strong>Keramik außerhalb von V&amp;B:</strong> Gmundner (Österreich), Granada-Fajalauza (Spanien), Kauzen-Bräu-Werbekrug.</li>
+</ul>
+
+<h2>Einzelstücke im Detail</h2>
+
+<!-- ITEM 1 -->
+<div class="card mittel">
+  <div class="card-head">
+    <div>
+      <h3>1. Villeroy &amp; Boch Septfontaines – Reiter/Blumen-Krug</h3>
+      <div class="meta">Luxembourg · Steingut · Zinndeckel</div>
+    </div>
+    <div class="price">ca. 30–80 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-mid">Solide Qualität</span>
+    <p>Steingut-Bierkrug mit Zinndeckel, Dekor mit Reiter (Bläser) und Blumenranken. Bodenmarke „Ancienne Manufacture Imperiale et Royale fondée en 1767 – Made in Luxembourg“. Schöner Gebrauchsdekor von V&amp;B, 2. Hälfte 20. Jh.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_9991%20Large.jpeg" alt="Krug 1 – Seitenansicht"><figcaption>IMG_9991</figcaption></figure>
+    <figure><img src="JPEG/IMG_9992%20Large.jpeg" alt="Krug 1 – Bodenmarke"><figcaption>IMG_9992 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 2 -->
+<div class="card mittel">
+  <div class="card-head">
+    <div>
+      <h3>2. Gmundner Keramik – Bierkrug mit Blumenkartusche</h3>
+      <div class="meta">Österreich · Handmalerei · Zinndeckel</div>
+    </div>
+    <div class="price">ca. 40–100 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-mid">Sammlungswürdig</span>
+    <p>Bierkrug mit Zinndeckel, blau-weißer Grund mit gelbem Zickzack und rosafarbenem Blumen-Medaillon. Bodenmarke „Gmundner Keramik – Made in Austria – Handmalerei“. Klassiker österreichischer Volkskeramik, handgemalt.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_9993%20Large.jpeg" alt="Krug 2 – Seitenansicht"><figcaption>IMG_9993</figcaption></figure>
+    <figure><img src="JPEG/IMG_9994%20Large.jpeg" alt="Krug 2 – Bodenmarke"><figcaption>IMG_9994 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 3 -->
+<div class="card gering">
+  <div class="card-head">
+    <div>
+      <h3>3. Gerz Exclusiv-Krug „Königl. Preußl. Posthalterei 1776“</h3>
+      <div class="meta">Deutsche Post Collection · Salzglasiertes Steinzeug</div>
+    </div>
+    <div class="price">ca. 10–25 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-low">Moderner Werbekrug</span>
+    <p>Creme/blaues Steinzeug, preußischer Adler. Bodenmarke „Gerz Exclusiv-Krug – Deutsche Post Collection“. Hohe Auflage, kaum Wertsteigerung.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_9995%20Large.jpeg" alt="Krug 3 – Front"><figcaption>IMG_9995</figcaption></figure>
+    <figure><img src="JPEG/IMG_9996%20Large.jpeg" alt="Krug 3 – Seite"><figcaption>IMG_9996</figcaption></figure>
+    <figure><img src="JPEG/IMG_9997%20Large.jpeg" alt="Krug 3 – Bodenmarke"><figcaption>IMG_9997 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 4 -->
+<div class="card highlight">
+  <div class="card-head">
+    <div>
+      <h3>4. Villeroy &amp; Boch „Acapulco“ – Bierkrug</h3>
+      <div class="meta">Design Christine Reuter (1967) · Luxembourg · Zinndeckel</div>
+    </div>
+    <div class="price">ca. 50–150 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-top">Interessant / gesucht</span>
+    <p>Kleiner Bierkrug mit bunter mexikanisch inspirierter Dekoration (Blumen, Vögel, Pilze). Bodenmarke V&amp;B Septfontaines, „Vitro Porcelaine ‘Acapulco’ – d’après un dessin original mexicain“. „Acapulco“ ist ein Kultdesign der 1960er/70er, heute wieder stark gesammelt – Bierkrüge sind im Service selten.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_9998%20Large.jpeg" alt="Krug 4 – Seitenansicht"><figcaption>IMG_9998</figcaption></figure>
+    <figure><img src="JPEG/IMG_9999%20Large.jpeg" alt="Krug 4 – Bodenmarke"><figcaption>IMG_9999 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 5 -->
+<div class="card mittel">
+  <div class="card-head">
+    <div>
+      <h3>5. Villeroy &amp; Boch „Botanica“ – Kanne</h3>
+      <div class="meta">Luxembourg · Vitro-Porcelaine · Zinndeckel</div>
+    </div>
+    <div class="price">ca. 40–90 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-mid">Gutes Serienstück</span>
+    <p>Bauchige Kanne mit Zinndeckel, Dekor Hahnenfuß (<em>Ranunculus</em>). Bodenmarke „Depuis 1748 – Villeroy &amp; Boch – Botanica – Vitro-Porcelaine“. Botanica ist sehr beliebt, besonders als Kanne.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0001%20Large.jpeg" alt="Kanne 5 – Seitenansicht"><figcaption>IMG_0001</figcaption></figure>
+    <figure><img src="JPEG/IMG_0002%20Large.jpeg" alt="Kanne 5 – Bodenmarke"><figcaption>IMG_0002 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 6 -->
+<div class="card mittel">
+  <div class="card-head">
+    <div>
+      <h3>6. Villeroy &amp; Boch „Botanica“ – Bierkrug (Lavendel)</h3>
+      <div class="meta">Luxembourg · Vitro-Porcelaine · Zinndeckel</div>
+    </div>
+    <div class="price">ca. 30–80 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-mid">Gutes Serienstück</span>
+    <p>Zylinderkrug mit Zinndeckel, Dekor <em>Lavandula angustifolia</em> (Echter Lavendel). Gleiche Bodenmarke wie Nr. 5 – als Paar mit der Kanne besonders reizvoll.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0003%20Large.jpeg" alt="Krug 6 – Seitenansicht"><figcaption>IMG_0003</figcaption></figure>
+    <figure><img src="JPEG/IMG_0004%20Large.jpeg" alt="Krug 6 – Bodenmarke"><figcaption>IMG_0004 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 7 -->
+<div class="card gering">
+  <div class="card-head">
+    <div>
+      <h3>7. Rastal „500 Jahre Post“ – Post-Edition 1990</h3>
+      <div class="meta">Porzellan · limitierte Jubiläumsauflage · mit Medaille</div>
+    </div>
+    <div class="price">ca. 20–50 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-low">Sammlerkrug mit Zertifikat</span>
+    <p>Porzellankrug mit reichem figürlichem Zinndeckel und Anhänger-Medaille „Praecisio &amp; Weltgeltung“, Motive „Kaiserliches Postamt“ und „Posthilfsstelle“. Bodenmarke Rastal, Jubiläumslogo „500 Jahre Post – Post-Edition – Limitierte Auflage zum Jubiläum 1990“. Hergestellt in hoher Auflage – prächtig, aber Markt schwach.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0005%20Large.jpeg" alt="Krug 7 – mit Medaille"><figcaption>IMG_0005</figcaption></figure>
+    <figure><img src="JPEG/IMG_0006%20Large.jpeg" alt="Krug 7 – Szene Posthalterei"><figcaption>IMG_0006</figcaption></figure>
+    <figure><img src="JPEG/IMG_0007%20Large.jpeg" alt="Krug 7 – Szene Posthilfsstelle"><figcaption>IMG_0007</figcaption></figure>
+    <figure><img src="JPEG/IMG_0008%20Large.jpeg" alt="Krug 7 – Medaille Detail"><figcaption>IMG_0008 (Medaille)</figcaption></figure>
+    <figure><img src="JPEG/IMG_0009%20Large.jpeg" alt="Krug 7 – Bodenmarke"><figcaption>IMG_0009 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 8 -->
+<div class="card mittel">
+  <div class="card-head">
+    <div>
+      <h3>8. Villeroy &amp; Boch Septfontaines – „Mettlach/Saar“</h3>
+      <div class="meta">Grauer Steinzeugkrug mit Landschaftsdekor</div>
+    </div>
+    <div class="price">ca. 20–50 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-mid">Firmenjubiläums-/Werbekrug</span>
+    <p>Grauer Steinzeugkrug mit Zinndeckel, monochromer Landschaftsdruck des V&amp;B-Stammwerks in Mettlach an der Saar. V&amp;B-Septfontaines-Bodenmarke.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0010%20Large.jpeg" alt="Krug 8 – Landschaftsdekor"><figcaption>IMG_0010</figcaption></figure>
+    <figure><img src="JPEG/IMG_0011%20Large.jpeg" alt="Krug 8 – Bodenmarke"><figcaption>IMG_0011 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 9 -->
+<div class="card highlight">
+  <div class="card-head">
+    <div>
+      <h3>9. Historistischer Relief-Steinkrug, Form-Nr. 1095</h3>
+      <div class="meta">„Germany“ · Wirtshausszenen · reicher figürlicher Zinndeckel</div>
+    </div>
+    <div class="price">ca. 80–250 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-top">Kostbar / Ältestes Stück</span>
+    <p>Reich reliefierter Steinzeugkrug mit bunt staffierten Wirtshaus-Szenen, prächtiger figürlicher Zinndeckel. Boden: eingeprägte Nummer 1095, „Germany“. Vermutlich spätes 19./frühes 20. Jh. (Historismus, Stil Matthias Girmscheid / Reinhold Merkelbach). <strong>Bei gutem Zustand das wertvollste Stück der Sammlung.</strong></p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0012%20Large.jpeg" alt="Krug 9 – Szene 1"><figcaption>IMG_0012</figcaption></figure>
+    <figure><img src="JPEG/IMG_0013%20Large.jpeg" alt="Krug 9 – Szene 2"><figcaption>IMG_0013</figcaption></figure>
+    <figure><img src="JPEG/IMG_0014%20Large.jpeg" alt="Krug 9 – Szene 3"><figcaption>IMG_0014</figcaption></figure>
+    <figure><img src="JPEG/IMG_0015%20Large.jpeg" alt="Krug 9 – Boden mit Nummer 1095"><figcaption>IMG_0015 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 10 -->
+<div class="card gering">
+  <div class="card-head">
+    <div>
+      <h3>10. Sammlerkrug „Jahreswechsel 2000/2001“</h3>
+      <div class="meta">Motiv „Glückwunsch zur Jahreswende 1901“ · mit Zertifikat</div>
+    </div>
+    <div class="price">ca. 15–35 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-low">Moderner Jahreskrug</span>
+    <p>Porzellankrug mit Zinndeckel, Jugendstil-Engel-Motiv im Stil einer Postkarte von 1901. Mit Echtheits-Zertifikat (Karl-Josef Weissbender). Markt für Jahreskrüge ist schwach.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0016%20Large.jpeg" alt="Krug 10 – Engel-Motiv"><figcaption>IMG_0016</figcaption></figure>
+    <figure><img src="JPEG/IMG_0017%20Large.jpeg" alt="Krug 10 – Bodenmarke"><figcaption>IMG_0017 (Boden)</figcaption></figure>
+    <figure><img src="JPEG/IMG_0018%20Large.jpeg" alt="Krug 10 – Zertifikat"><figcaption>IMG_0018 (Zertifikat)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 11 -->
+<div class="card gering">
+  <div class="card-head">
+    <div>
+      <h3>11. Jagdkrug „Kreisgruppe BJV Kitzingen“</h3>
+      <div class="meta">Bayerischer Jagdverband · Reh-Motiv · Zinndeckel</div>
+    </div>
+    <div class="price">ca. 10–25 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-low">Vereins-/Erinnerungskrug</span>
+    <p>Vereinskrug mit Rehbock-Motiv und Zinndeckel. Bodenaufschrift „Kreisgruppe BJV Kitzingen“. Nur für Mitglieder/Regionalsammler interessant.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0019%20Large.jpeg" alt="Krug 11 – Rehbock"><figcaption>IMG_0019</figcaption></figure>
+    <figure><img src="JPEG/IMG_0020%20Large.jpeg" alt="Krug 11 – Bodenmarke"><figcaption>IMG_0020 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 12 -->
+<div class="card mittel">
+  <div class="card-head">
+    <div>
+      <h3>12. Villeroy &amp; Boch Mettlach „Der Jäger“</h3>
+      <div class="meta">Mettlacher Kupferstich · Unterglasurdekor · Zinndeckel</div>
+    </div>
+    <div class="price">ca. 40–100 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-mid">Beliebte Mettlach-Serie</span>
+    <p>Zylinderkrug mit fein gestochener Jagdszene (Jäger mit Hund) in grünem Efeuornament. Bodenmarke „V&amp;B Mettlach – Mettlacher Kupferstich – Unterglasurdekor – Der Jäger – Made in Germany“. Gute Qualität, guter Wiederverkauf.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0021%20Large.jpeg" alt="Krug 12 – Jäger mit Hund"><figcaption>IMG_0021</figcaption></figure>
+    <figure><img src="JPEG/IMG_0022%20Large.jpeg" alt="Krug 12 – Seitenansicht"><figcaption>IMG_0022</figcaption></figure>
+    <figure><img src="JPEG/IMG_0023%20Large.jpeg" alt="Krug 12 – Bodenmarke Der Jäger"><figcaption>IMG_0023 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 13 -->
+<div class="card mittel">
+  <div class="card-head">
+    <div>
+      <h3>13. Villeroy &amp; Boch Mettlach „Artemis“</h3>
+      <div class="meta">Mettlacher Kupferstich · Unterglasurdekor · Zinndeckel</div>
+    </div>
+    <div class="price">ca. 40–100 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-mid">Beliebte Mettlach-Serie</span>
+    <p>Konischer Krug mit Jagd-/Alpenszenen. Bodenmarke „V&amp;B Mettlach – Mettlacher Kupferstich – ‘Artemis’ – Made in Germany“. Passt thematisch zu Nr. 12 – als Paar stärker.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0024%20Large.jpeg" alt="Krug 13 – Jagdszene"><figcaption>IMG_0024</figcaption></figure>
+    <figure><img src="JPEG/IMG_0025%20Large.jpeg" alt="Krug 13 – andere Szene"><figcaption>IMG_0025</figcaption></figure>
+    <figure><img src="JPEG/IMG_0026%20Large.jpeg" alt="Krug 13 – Bodenmarke Artemis"><figcaption>IMG_0026 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 14 -->
+<div class="card mittel">
+  <div class="card-head">
+    <div>
+      <h3>14. Westerwälder Steinzeugkrug</h3>
+      <div class="meta">Salzglasiert blau/grau · Relief · Zinndeckel</div>
+    </div>
+    <div class="price">ca. 25–70 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-mid">Traditionelles Kannenbäcker-Steinzeug</span>
+    <p>Walzenkrug mit klassischen Westerwald-Reliefdekoren (Drache/Voluten, Figur), blaue Kobaltbemalung. Dreieckige Bodenmarke „GK Westerwald“ o. ä. Wahrscheinlich Mitte 20. Jh., dekorativ.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0027%20Large.jpeg" alt="Krug 14 – Drachenrelief"><figcaption>IMG_0027</figcaption></figure>
+    <figure><img src="JPEG/IMG_0028%20Large.jpeg" alt="Krug 14 – andere Seite"><figcaption>IMG_0028</figcaption></figure>
+    <figure><img src="JPEG/IMG_0029%20Large.jpeg" alt="Krug 14 – Bodenmarke"><figcaption>IMG_0029 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 15 -->
+<div class="card gering">
+  <div class="card-head">
+    <div>
+      <h3>15. Kauzen-Bräu Ochsenfurt – Rathauskrug</h3>
+      <div class="meta">Brauerei-Werbekrug · ohne Deckel</div>
+    </div>
+    <div class="price">ca. 5–15 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-low">Brauerei-Werbekrug</span>
+    <p>Einfacher Steingutkrug ohne Deckel, Motiv Ochsenfurter Rathaus mit Text zum „Kauzenbuch“ (gestiftet 1611 von Konrad Ludwig von Zobel). Nostalgiewert, geringer Sammlerwert.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0030%20Large.jpeg" alt="Krug 15 – Rathausmotiv"><figcaption>IMG_0030</figcaption></figure>
+    <figure><img src="JPEG/IMG_0031%20Large.jpeg" alt="Krug 15 – Text"><figcaption>IMG_0031</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 16 -->
+<div class="card gering">
+  <div class="card-head">
+    <div>
+      <h3>16. Granada-Keramik „Fajalauza“ – kleiner Henkelkrug</h3>
+      <div class="meta">Andalusien (Spanien) · weißgrundig mit grüner Blumenmalerei</div>
+    </div>
+    <div class="price">ca. 10–25 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-low">Urlaubs-/Volkskeramik</span>
+    <p>Kleiner weißgrundiger Henkelkrug mit grüner Blumenmalerei und aufgesetztem Stopfen, 0,7 L. Bodenmarke blaue Blüte, „0,71“. Typisch andalusischer Fajalauza-Stil, dekorativ.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0032%20Large.jpeg" alt="Krug 16 – Seitenansicht"><figcaption>IMG_0032</figcaption></figure>
+    <figure><img src="JPEG/IMG_0033%20Large.jpeg" alt="Krug 16 – Bodenmarke"><figcaption>IMG_0033 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 17 -->
+<div class="card mittel">
+  <div class="card-head">
+    <div>
+      <h3>17. Kurfürsten-Glaskrug (Emailmalerei)</h3>
+      <div class="meta">„Röm. Kewser“, „Chur Cöllen“, „Chur Trier“ · Zinndeckel</div>
+    </div>
+    <div class="price">ca. 30–80 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-mid">Historistische Replik</span>
+    <p>Glaskrug mit Zinndeckel und farbiger Emailmalerei von Kaiser und Kurfürsten (Kurfürstenhumpen-Motiv). Kein Barockoriginal, aber eine hübsche Replik (wohl 2. Hälfte 20. Jh.), Deckel mit Zinnmarke.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0034%20Large.jpeg" alt="Krug 17 – Chur Cöllen"><figcaption>IMG_0034</figcaption></figure>
+    <figure><img src="JPEG/IMG_0035%20Large.jpeg" alt="Krug 17 – Chur Trier"><figcaption>IMG_0035</figcaption></figure>
+    <figure><img src="JPEG/IMG_0036%20Large.jpeg" alt="Krug 17 – Röm. Kewser"><figcaption>IMG_0036</figcaption></figure>
+    <figure><img src="JPEG/IMG_0037%20Large.jpeg" alt="Krug 17 – Deckelmarke"><figcaption>IMG_0037 (Deckel)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 18 -->
+<div class="card highlight">
+  <div class="card-head">
+    <div>
+      <h3>18. Mundgeblasenes Waldglas-Bierseidel</h3>
+      <div class="meta">Grünstichiges Glas · Luftblasen · Zinndeckel</div>
+    </div>
+    <div class="price">ca. 60–200 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-top">Interessant / potenziell alt</span>
+    <p>Dickwandiger, leicht grünstichiger Glaskrug mit sichtbaren Luftblasen (mundgeblasen!), Zinndeckel. Händleraufkleber „Oppenländer Uhren-Schmuck-Optik, Kitzingen“. Die Form und die Luftblasen sprechen für ein echtes 19.-Jh.-Bauernglas. <strong>Nach Nr. 9 das zweit-interessanteste Stück.</strong></p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0038%20Large.jpeg" alt="Krug 18 – Seitenansicht"><figcaption>IMG_0038</figcaption></figure>
+    <figure><img src="JPEG/IMG_0039%20Large.jpeg" alt="Krug 18 – Deckel mit Händleretikett"><figcaption>IMG_0039 (Deckel)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 19 -->
+<div class="card mittel">
+  <div class="card-head">
+    <div>
+      <h3>19. Jagd-Glaskrug mit Hirschätzung I</h3>
+      <div class="meta">Geätzter Hirsch · Sternschliff am Boden · Zinndeckel</div>
+    </div>
+    <div class="price">ca. 20–50 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-mid">Jagdlicher Glaskrug</span>
+    <p>Glaskrug mit geätztem Hirsch-im-Wald-Motiv, Sternschliff am Boden, Zinndeckel. Mittlere Qualität, dekorativ.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0040%20Large.jpeg" alt="Krug 19 – Hirschätzung"><figcaption>IMG_0040</figcaption></figure>
+    <figure><img src="JPEG/IMG_0041%20Large.jpeg" alt="Krug 19 – Sternschliff Boden"><figcaption>IMG_0041 (Boden)</figcaption></figure>
+  </div>
+</div>
+
+<!-- ITEM 20 -->
+<div class="card mittel">
+  <div class="card-head">
+    <div>
+      <h3>20. Jagd-Glaskrug mit Hirschätzung II</h3>
+      <div class="meta">Zinndeckel mit Jagdplakette &amp; Lorbeerrand</div>
+    </div>
+    <div class="price">ca. 20–60 €</div>
+  </div>
+  <div class="desc">
+    <span class="tag tag-mid">Jagdlicher Glaskrug</span>
+    <p>Zweiter geätzter Hirsch-Glaskrug, Zinndeckel mit reliefierter Jagdplakette und Lorbeerrand. Etwas aufwendigerer Deckel als Nr. 19.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="JPEG/IMG_0042%20Large.jpeg" alt="Krug 20 – Hirschätzung mit Deckel"><figcaption>IMG_0042</figcaption></figure>
+    <figure><img src="JPEG/IMG_0043%20Large.jpeg" alt="Krug 20 – Deckelmarke"><figcaption>IMG_0043 (Deckel)</figcaption></figure>
+  </div>
+</div>
+
+<h2>Zusammenfassung &amp; Empfehlung</h2>
+<div class="summary">
+
+<p><strong>Gesamteinschätzung:</strong> Es handelt sich um eine <em>solide, liebevoll
+zusammengetragene Gebrauchssammlung</em>, aber <em>nicht um eine museale
+Sammlung</em>. Der Großteil sind industriell gefertigte Sammler- und Geschenkkrüge
+der zweiten Hälfte des 20. Jahrhunderts. Der geschätzte Gesamt-Liebhaberwert
+liegt grob bei <strong>ca. 500 – 1.400 €</strong> (Einzelverkauf, optimistisch).</p>
+
+<p><strong>Die wirklich interessanten Stücke (unbedingt behalten / gezielt verkaufen):</strong></p>
+<ul>
+  <li><strong>Nr. 9</strong> – Historistischer Relief-Steinkrug 1095: ältestes und vermutlich wertvollstes Stück.</li>
+  <li><strong>Nr. 18</strong> – Mundgeblasener Glaskrug mit Luftblasen: möglicherweise echtes 19.-Jh.-Bauernglas.</li>
+  <li><strong>Nr. 4</strong> – V&amp;B „Acapulco“ Bierkrug: Design-Klassiker, wieder gefragt.</li>
+  <li><strong>Nr. 12 &amp; 13</strong> – V&amp;B Mettlach „Der Jäger“ + „Artemis“: schönes Paar aus derselben Serie.</li>
+  <li><strong>Nr. 5 &amp; 6</strong> – V&amp;B „Botanica“ Kanne + Krug: als Paar dekorativ und gut verkäuflich.</li>
+  <li><strong>Nr. 2</strong> – Gmundner Keramik handgemalt: klassisches österreichisches Sammelgebiet.</li>
+</ul>
+
+<p><strong>Solide Mittelklasse (behalten oder en-bloc verkaufen):</strong>
+Nr. 1 (V&amp;B Septfontaines Reiter), Nr. 8 (V&amp;B Mettlach/Saar),
+Nr. 14 (Westerwald), Nr. 17 (Kurfürstenhumpen-Replik),
+Nr. 19 &amp; 20 (Jagd-Glaskrüge).</p>
+
+<p><strong>Dekorativ, aber geringer Marktwert (verschenken oder günstig abgeben):</strong>
+Nr. 3 (Gerz Deutsche Post), Nr. 7 (500 Jahre Post Rastal),
+Nr. 10 (Jahreswechsel 2000/2001), Nr. 11 (BJV Kitzingen),
+Nr. 15 (Kauzen-Bräu), Nr. 16 (Granada-Kännchen).</p>
+
+<p><strong>Wegwerfen: keines.</strong> Alle Stücke sind intakt und haben zumindest
+einen Dekorationswert. Selbst die günstigsten Werbekrüge finden über eBay
+Kleinanzeigen oder auf einem Flohmarkt noch Abnehmer.</p>
+
+<p><strong>Empfehlung für das weitere Vorgehen:</strong></p>
+<ul>
+  <li>Die „interessanten Stücke“ einzeln über eBay oder ein spezialisiertes
+      Auktionshaus versteigern lassen.</li>
+  <li>Die Mittelklasse als Konvolut bei eBay Kleinanzeigen anbieten.</li>
+  <li>Die schwächer bewerteten Krüge als Geschenk an Verwandte, Vereine oder auf
+      dem Flohmarkt abgeben.</li>
+  <li>Bei Nr. 9 und Nr. 18 vor dem Verkauf eine kostenlose Erstschätzung bei
+      einem Auktionshaus einholen.</li>
+</ul>
+
+</div>
+
+<p style="font-size:.82rem;color:#777;margin-top:2rem;">
+Erstellt am 9. April 2026 auf Basis der Fotos im Ordner <code>Krugsammlung_OpiOmi/JPEG</code>.
+</p>
+
+<!-- Modal / Lightbox -->
+<div id="modal" role="dialog" aria-modal="true" aria-label="Bildvorschau">
+  <button class="close-btn" aria-label="Schließen">&times;</button>
+  <button class="nav prev" aria-label="Vorheriges Bild">&#8249;</button>
+  <img src="" alt="">
+  <button class="nav next" aria-label="Nächstes Bild">&#8250;</button>
+  <div class="caption"></div>
+</div>
+
+<script>
+(function () {
+  const modal = document.getElementById('modal');
+  const modalImg = modal.querySelector('img');
+  const caption = modal.querySelector('.caption');
+  const closeBtn = modal.querySelector('.close-btn');
+  const prevBtn = modal.querySelector('.prev');
+  const nextBtn = modal.querySelector('.next');
+
+  // Collect all gallery images in document order
+  const images = Array.from(document.querySelectorAll('.gallery img'));
+  let currentIndex = -1;
+
+  function show(index) {
+    if (index < 0 || index >= images.length) return;
+    currentIndex = index;
+    const img = images[index];
+    modalImg.src = img.src;
+    modalImg.alt = img.alt || '';
+    const figcap = img.parentElement.querySelector('figcaption');
+    caption.textContent = (figcap ? figcap.textContent + ' — ' : '') + (img.alt || '');
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function close() {
+    modal.classList.remove('open');
+    modalImg.src = '';
+    document.body.style.overflow = '';
+    currentIndex = -1;
+  }
+
+  function next() { show((currentIndex + 1) % images.length); }
+  function prev() { show((currentIndex - 1 + images.length) % images.length); }
+
+  images.forEach((img, i) => {
+    img.addEventListener('click', () => show(i));
+  });
+
+  closeBtn.addEventListener('click', (e) => { e.stopPropagation(); close(); });
+  prevBtn.addEventListener('click', (e) => { e.stopPropagation(); prev(); });
+  nextBtn.addEventListener('click', (e) => { e.stopPropagation(); next(); });
+
+  // Click on backdrop (but not on the image itself) closes
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal || e.target === modalImg) close();
+  });
+
+  // Keyboard: Esc closes, arrows navigate
+  document.addEventListener('keydown', (e) => {
+    if (!modal.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowRight') next();
+    else if (e.key === 'ArrowLeft') prev();
+  });
+})();
+</script>
+
+</body>
+</html>
